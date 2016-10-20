@@ -7,3 +7,6 @@ http://www.softfinity.com/blog/using-knockout-js-with-php-best-practices/
 
 #Nice idea for menu
 http://jsfiddle.net/b43hj/
+
+Gorgeous Animations on Scroll
+http://michalsnik.github.io/aos/

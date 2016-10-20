@@ -4,3 +4,6 @@ Using technologies for now: https://fatfreeframework.com/user-guide
 
 #Knockout.js
 http://www.softfinity.com/blog/using-knockout-js-with-php-best-practices/
+
+#Nice idea for menu
+http://jsfiddle.net/b43hj/
